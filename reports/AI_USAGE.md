@@ -9,7 +9,7 @@ correctness, reproducibility and originality. This file records how AI was used 
 | **Claude (Anthropic), Claude app with a code workspace and computer access** | Architecture design, writing almost all of the source code, scripts, tests and documentation; running the setup and pipeline tasks in VS Code on the student's laptop; drafting the technical report from the measured results. |
 | Pretrained models (not generative assistance, but external resources) | `all-MiniLM-L6-v2`, `nli-deberta-v3-small` (and `nli-deberta-v3-xsmall`, compared in E7), BERT-mini/tiny/small checkpoints, `Qwen2.5-0.5B-Instruct`. All are cited in the technical report. |
 
-*(Student: add any other tool you used, e.g. GitHub Copilot inside VS Code, with its purpose.)*
+
 
 ## 2. Significant prompts (student → Claude)
 1. Two NLP textbooks were provided as references: *Practical Natural Language Processing* (Vajjala et al., O'Reilly 2020)
@@ -66,9 +66,8 @@ Found by running the code on a small synthetic test corpus and on the real data:
   parser and cross-checked against the printed figures in the 10-K/10-Q text; textual answers must occur verbatim in the
   filings; unverifiable items are excluded and listed.
 * **No fabricated results**: every number in the report is produced by the scripts and stored in `reports/results/`.
-* **Student review**: *(student: describe what you checked yourself — e.g. spot-checked N reference answers against the
-  original filings on sec.gov, read the code of the from-scratch components, re-ran task 0 on a clean checkout.)*
 
+  
 ## 6. Responsibility
 The student is responsible for the submission and must be able to explain every component, including the mathematics of
 BM25, MinHash/LSH, IVF, LSA and RRF, and the training of the transformer classifier (see the technical report).
