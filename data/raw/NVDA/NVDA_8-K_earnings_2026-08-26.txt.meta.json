@@ -1,0 +1,15 @@
+{
+  "ticker": "NVDA",
+  "company": "NVIDIA Corporation",
+  "form": "8-K",
+  "doc_type": "earnings_release",
+  "filing_date": "2026-08-26",
+  "report_date": "2026-08-26",
+  "accession": "0001045810-26-000073",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000073/q2fy27pr.htm",
+  "title": "NVIDIA Corporation earnings press release (8-K Ex.99.1) filed 2026-08-26",
+  "note": "Exhibit 99.1 HTML converted to plain text at acquisition time (tables kept as pipe-separated rows).",
+  "sha256": "8a86230d5935baf1cded17a279ee852ad65bd7cca52acd6fea295637281108c1",
+  "bytes": 23311,
+  "retrieved_at": "2026-12-14T16:26:27+00:00"
+}

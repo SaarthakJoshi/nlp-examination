@@ -1,0 +1,104 @@
+
+Loading weights:   0%|          | 0/73 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 73/73 [00:00<00:00, 780.76it/s]
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:  17%|█▋        | 35/202 [00:00<00:00, 347.63it/s]
+Loading weights:  95%|█████████▌| 192/202 [00:00<00:00, 1058.00it/s]
+Loading weights: 100%|██████████| 202/202 [00:00<00:00, 991.32it/s] 
+[models] loaded NLI cross-encoder/nli-deberta-v3-xsmall in 3.7s labels=['contradiction', 'entailment', 'neutral']
+dev=15 test=75
+E2 retrieval depth
+
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]
+Loading weights:  65%|██████▌   | 67/103 [00:00<00:00, 665.97it/s]
+Loading weights: 100%|██████████| 103/103 [00:00<00:00, 1009.61it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[models] loaded embedder sentence-transformers/all-MiniLM-L6-v2 in 1.0s
+  E2 k=3: dev acc=0.867 lat=494.7ms | test acc=0.84
+  E2 k=5: dev acc=0.867 lat=681.3ms | test acc=0.84
+  E2 k=8: dev acc=0.867 lat=419.9ms | test acc=0.84
+  E2 k=12: dev acc=0.867 lat=766.5ms | test acc=0.84
+  E2 k=20: dev acc=0.867 lat=445.6ms | test acc=0.84
+E3 embedding models
+
+Loading weights:   0%|          | 0/55 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 55/55 [00:00<00:00, 1259.41it/s]
+[models] loaded embedder sentence-transformers/paraphrase-MiniLM-L3-v2 in 12.9s
+  E3 sentence-transformers/paraphrase-MiniLM-L3-v2: params=17.4M encode=71s dev MRR=0.45
+  E3 sentence-transformers/all-MiniLM-L6-v2: params=22.7M encode=224s dev MRR=0.282
+
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]
+Loading weights:  33%|███▎      | 66/199 [00:00<00:00, 654.76it/s]
+Loading weights: 100%|██████████| 199/199 [00:00<00:00, 1202.62it/s]
+[models] loaded embedder BAAI/bge-small-en-v1.5 in 1.6s
+  E3 BAAI/bge-small-en-v1.5: params=33.4M encode=674s dev MRR=0.359
+E4 exact vs approximate
+  E4 exact=4.454ms; scaling={10000: {'exact_ms': 1.08, 'ivf_ms(nprobe=8)': 1.68, 'ivf_build_s': 0.5, 'recall@10': 0.3}, 100000: {'exact_ms': 9.68, 'ivf_ms(nprobe=8)': 5.67, 'ivf_build_s': 16.5, 'recall@10': 0.195}}
+E7 NLI model size
+  verifier full_verifier                acc=0.911 P=1.0 R=0.683
+  verifier numeric_rules_only (no NLI)  acc=0.867 P=1.0 R=0.524
+  verifier nli_only                     acc=0.8 P=0.636 R=0.667
+  verifier lexical_overlap_baseline     acc=0.747 P=0.542 R=0.619
+
+Loading weights:   0%|          | 0/106 [00:00<?, ?it/s]
+Loading weights:  33%|███▎      | 35/106 [00:00<00:00, 337.99it/s]
+Loading weights:  65%|██████▌   | 69/106 [00:00<00:00, 290.12it/s]
+Loading weights: 100%|██████████| 106/106 [00:00<00:00, 441.85it/s]
+[models] loaded NLI cross-encoder/nli-deberta-v3-small in 22.9s labels=['contradiction', 'entailment', 'neutral']
+  verifier full_verifier                acc=0.924 P=1.0 R=0.73
+  verifier numeric_rules_only (no NLI)  acc=0.867 P=1.0 R=0.524
+  verifier nli_only                     acc=0.827 P=0.676 R=0.73
+  verifier lexical_overlap_baseline     acc=0.747 P=0.542 R=0.619
+E5/E6 generation & context length
+
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]
+Loading weights:   7%|▋         | 20/290 [00:00<00:02, 128.52it/s]
+Loading weights:  13%|█▎        | 37/290 [00:00<00:02, 121.59it/s]
+Loading weights:  20%|█▉        | 57/290 [00:00<00:01, 127.94it/s]
+Loading weights:  24%|██▍       | 70/290 [00:00<00:01, 118.20it/s]
+Loading weights:  32%|███▏      | 93/290 [00:00<00:01, 142.73it/s]
+Loading weights:  38%|███▊      | 111/290 [00:00<00:01, 150.41it/s]
+Loading weights:  44%|████▍     | 128/290 [00:00<00:01, 142.21it/s]
+Loading weights:  49%|████▉     | 143/290 [00:01<00:01, 139.68it/s]
+Loading weights:  54%|█████▍    | 158/290 [00:01<00:00, 136.41it/s]
+Loading weights:  62%|██████▏   | 179/290 [00:01<00:00, 138.33it/s]
+Loading weights:  67%|██████▋   | 193/290 [00:01<00:00, 122.34it/s]
+Loading weights:  71%|███████   | 206/290 [00:01<00:00, 111.06it/s]
+Loading weights:  75%|███████▌  | 218/290 [00:01<00:00, 105.71it/s]
+Loading weights:  79%|███████▉  | 229/290 [00:01<00:00, 103.03it/s]
+Loading weights:  83%|████████▎ | 240/290 [00:01<00:00, 102.71it/s]
+Loading weights:  89%|████████▊ | 257/290 [00:02<00:00, 79.95it/s] 
+Loading weights:  94%|█████████▍| 273/290 [00:02<00:00, 81.20it/s]
+Loading weights:  97%|█████████▋| 282/290 [00:02<00:00, 63.94it/s]
+Loading weights: 100%|██████████| 290/290 [00:02<00:00, 106.98it/s]
+  E5/E6 Qwen/Qwen2.5-0.5B-Instruct ctx=1: prompt=296 tok, latency=11.08s, supported=0.667
+  E5/E6 Qwen/Qwen2.5-0.5B-Instruct ctx=2: prompt=464 tok, latency=9.47s, supported=0.417
+  E5/E6 Qwen/Qwen2.5-0.5B-Instruct ctx=4: prompt=850 tok, latency=13.45s, supported=0.583
+  E5/E6 Qwen/Qwen2.5-0.5B-Instruct ctx=8: prompt=1533 tok, latency=16.15s, supported=0.583
+E1 chunk size (re-ingests the corpus per setting)
+
+Loading weights:   0%|          | 0/73 [00:00<?, ?it/s]
+Loading weights:  27%|██▋       | 20/73 [00:00<00:00, 198.11it/s]
+Loading weights: 100%|██████████| 73/73 [00:00<00:00, 526.30it/s]
+[index] inverted index: 7859 chunks, 10388 terms (1.8s)
+[index] LSA (7859, 200) (6.1s)
+[index] dense (7859, 384) + IVF (307.2s)
+  E1 chunk=100: chunks=7859 dev MRR(adaptive)=0.242 dev acc=0.867 build=422s
+
+Loading weights:   0%|          | 0/73 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 73/73 [00:00<00:00, 743.95it/s]
+[index] inverted index: 4379 chunks, 10388 terms (1.7s)
+[index] LSA (4379, 200) (5.1s)
+[index] dense (4379, 384) + IVF (211.7s)
+  E1 chunk=180: chunks=4379 dev MRR(adaptive)=0.399 dev acc=0.867 build=324s
+
+Loading weights:   0%|          | 0/73 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 73/73 [00:00<00:00, 830.75it/s]
+[index] inverted index: 2668 chunks, 10388 terms (1.3s)
+[index] LSA (2668, 200) (4.2s)
+[index] dense (2668, 384) + IVF (103.8s)
+  E1 chunk=300: chunks=2668 dev MRR(adaptive)=0.303 dev acc=0.867 build=205s
+EXPERIMENTS OK -> C:\Users\saart\Documents\nlp examination\reports\results\experiments.json
+
+[exit code 0]

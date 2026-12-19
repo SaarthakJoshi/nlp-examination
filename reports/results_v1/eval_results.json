@@ -1,0 +1,785 @@
+{
+  "split": "test",
+  "n_queries": 75,
+  "categories": {
+    "exact_numeric": 17,
+    "temporal": 12,
+    "multihop_growth": 6,
+    "contradiction": 3,
+    "relational": 12,
+    "multihop_compare": 5,
+    "bridge": 2,
+    "semantic": 8,
+    "robustness_paraphrase": 3,
+    "robustness_calendar": 1,
+    "robustness_text_only": 2,
+    "unanswerable": 4
+  },
+  "query_classifier": "fine-tuned-transformer",
+  "retrieval": {
+    "bm25": {
+      "recall@5": 0.269,
+      "recall@10": 0.29,
+      "hit@5": 0.577,
+      "mrr@10": 0.428,
+      "ndcg@10": 0.27,
+      "latency_ms_mean": 38.8,
+      "n": 71,
+      "mrr_by_category": {
+        "exact_numeric": 0.505,
+        "temporal": 0.521,
+        "multihop_growth": 0.257,
+        "contradiction": 0.75,
+        "relational": 0.352,
+        "multihop_compare": 0.056,
+        "bridge": 0.0,
+        "semantic": 0.893,
+        "robustness_paraphrase": 0.048,
+        "robustness_calendar": 0.0,
+        "robustness_text_only": 0.0
+      }
+    },
+    "tfidf": {
+      "recall@5": 0.256,
+      "recall@10": 0.292,
+      "hit@5": 0.592,
+      "mrr@10": 0.434,
+      "ndcg@10": 0.271,
+      "latency_ms_mean": 41.8,
+      "n": 71,
+      "mrr_by_category": {
+        "exact_numeric": 0.543,
+        "temporal": 0.492,
+        "multihop_growth": 0.25,
+        "contradiction": 0.833,
+        "relational": 0.297,
+        "multihop_compare": 0.157,
+        "bridge": 0.0,
+        "semantic": 0.896,
+        "robustness_paraphrase": 0.048,
+        "robustness_calendar": 0.0,
+        "robustness_text_only": 0.0
+      }
+    },
+    "lsa": {
+      "recall@5": 0.256,
+      "recall@10": 0.323,
+      "hit@5": 0.648,
+      "mrr@10": 0.472,
+      "ndcg@10": 0.289,
+      "latency_ms_mean": 58.3,
+      "n": 71,
+      "mrr_by_category": {
+        "exact_numeric": 0.62,
+        "temporal": 0.585,
+        "multihop_growth": 0.422,
+        "contradiction": 0.533,
+        "relational": 0.238,
+        "multihop_compare": 0.3,
+        "bridge": 0.0,
+        "semantic": 0.906,
+        "robustness_paraphrase": 0.07,
+        "robustness_calendar": 0.0,
+        "robustness_text_only": 0.0
+      }
+    },
+    "dense": {
+      "recall@5": 0.319,
+      "recall@10": 0.352,
+      "hit@5": 0.789,
+      "mrr@10": 0.42,
+      "ndcg@10": 0.28,
+      "latency_ms_mean": 78.7,
+      "n": 71,
+      "mrr_by_category": {
+        "exact_numeric": 0.457,
+        "temporal": 0.475,
+        "multihop_growth": 0.474,
+        "contradiction": 0.444,
+        "relational": 0.347,
+        "multihop_compare": 0.217,
+        "bridge": 0.0,
+        "semantic": 0.608,
+        "robustness_paraphrase": 0.248,
+        "robustness_calendar": 1.0,
+        "robustness_text_only": 0.167
+      }
+    },
+    "dense_ivf": {
+      "recall@5": 0.325,
+      "recall@10": 0.348,
+      "hit@5": 0.789,
+      "mrr@10": 0.425,
+      "ndcg@10": 0.279,
+      "latency_ms_mean": 61.5,
+      "n": 71,
+      "mrr_by_category": {
+        "exact_numeric": 0.457,
+        "temporal": 0.517,
+        "multihop_growth": 0.483,
+        "contradiction": 0.444,
+        "relational": 0.331,
+        "multihop_compare": 0.217,
+        "bridge": 0.0,
+        "semantic": 0.608,
+        "robustness_paraphrase": 0.248,
+        "robustness_calendar": 1.0,
+        "robustness_text_only": 0.167
+      }
+    },
+    "graph": {
+      "recall@5": 0.062,
+      "recall@10": 0.077,
+      "hit@5": 0.169,
+      "mrr@10": 0.094,
+      "ndcg@10": 0.054,
+      "latency_ms_mean": 30.7,
+      "n": 71,
+      "mrr_by_category": {
+        "exact_numeric": 0.0,
+        "temporal": 0.032,
+        "multihop_growth": 0.0,
+        "contradiction": 0.0,
+        "relational": 0.422,
+        "multihop_compare": 0.0,
+        "bridge": 0.071,
+        "semantic": 0.138,
+        "robustness_paraphrase": 0.0,
+        "robustness_calendar": 0.0,
+        "robustness_text_only": 0.0
+      }
+    },
+    "hybrid_rrf": {
+      "recall@5": 0.317,
+      "recall@10": 0.367,
+      "hit@5": 0.746,
+      "mrr@10": 0.518,
+      "ndcg@10": 0.319,
+      "latency_ms_mean": 74.1,
+      "n": 71,
+      "mrr_by_category": {
+        "exact_numeric": 0.456,
+        "temporal": 0.639,
+        "multihop_growth": 0.417,
+        "contradiction": 1.0,
+        "relational": 0.441,
+        "multihop_compare": 0.395,
+        "bridge": 0.0,
+        "semantic": 0.938,
+        "robustness_paraphrase": 0.204,
+        "robustness_calendar": 0.143,
+        "robustness_text_only": 0.167
+      }
+    },
+    "adaptive": {
+      "recall@5": 0.324,
+      "recall@10": 0.335,
+      "hit@5": 0.704,
+      "mrr@10": 0.502,
+      "ndcg@10": 0.298,
+      "latency_ms_mean": 91.0,
+      "n": 71,
+      "mrr_by_category": {
+        "exact_numeric": 0.443,
+        "temporal": 0.708,
+        "multihop_growth": 0.38,
+        "contradiction": 0.833,
+        "relational": 0.397,
+        "multihop_compare": 0.4,
+        "bridge": 0.0,
+        "semantic": 0.938,
+        "robustness_paraphrase": 0.133,
+        "robustness_calendar": 0.0,
+        "robustness_text_only": 0.083
+      }
+    },
+    "adaptive_no_metadata": {
+      "recall@5": 0.237,
+      "recall@10": 0.249,
+      "hit@5": 0.592,
+      "mrr@10": 0.439,
+      "ndcg@10": 0.236
+    }
+  },
+  "answers": {
+    "full_system": {
+      "accuracy": 0.84,
+      "n": 75,
+      "abstain_rate": 0.173,
+      "precision_when_answered": 0.952,
+      "by_category": {
+        "bridge": 0.0,
+        "contradiction": 1.0,
+        "exact_numeric": 0.882,
+        "multihop_compare": 1.0,
+        "multihop_growth": 0.833,
+        "relational": 0.667,
+        "robustness_calendar": 1.0,
+        "robustness_paraphrase": 1.0,
+        "robustness_text_only": 0.0,
+        "semantic": 1.0,
+        "temporal": 0.917,
+        "unanswerable": 1.0
+      },
+      "unsupported_claim_rate": 0.122,
+      "citation_precision": 0.762,
+      "latency_ms_mean": 567.3,
+      "latency_ms_median": 442.3,
+      "latency_ms_p95": 1249.0,
+      "settings": {
+        "strategy": "adaptive",
+        "decompose": true,
+        "verify": true,
+        "detect_conflicts": true,
+        "structured": true
+      }
+    },
+    "baseline_bm25_single_pass": {
+      "accuracy": 0.52,
+      "n": 75,
+      "abstain_rate": 0.28,
+      "precision_when_answered": 0.685,
+      "by_category": {
+        "bridge": 0.0,
+        "contradiction": 1.0,
+        "exact_numeric": 0.412,
+        "multihop_compare": 0.0,
+        "multihop_growth": 0.0,
+        "relational": 1.0,
+        "robustness_calendar": 0.0,
+        "robustness_paraphrase": 0.333,
+        "robustness_text_only": 0.0,
+        "semantic": 0.625,
+        "temporal": 0.75,
+        "unanswerable": 0.5
+      },
+      "unsupported_claim_rate": 0.0,
+      "citation_precision": 0.558,
+      "latency_ms_mean": 80.5,
+      "latency_ms_median": 51.6,
+      "latency_ms_p95": 68.8,
+      "settings": {
+        "strategy": "bm25",
+        "decompose": false,
+        "verify": false,
+        "detect_conflicts": false,
+        "structured": false,
+        "max_rounds": 1
+      }
+    },
+    "baseline_dense_single_pass": {
+      "accuracy": 0.707,
+      "n": 75,
+      "abstain_rate": 0.08,
+      "precision_when_answered": 0.739,
+      "by_category": {
+        "bridge": 0.0,
+        "contradiction": 1.0,
+        "exact_numeric": 1.0,
+        "multihop_compare": 0.0,
+        "multihop_growth": 0.0,
+        "relational": 1.0,
+        "robustness_calendar": 0.0,
+        "robustness_paraphrase": 0.667,
+        "robustness_text_only": 0.0,
+        "semantic": 0.625,
+        "temporal": 1.0,
+        "unanswerable": 0.5
+      },
+      "unsupported_claim_rate": 0.0,
+      "citation_precision": 0.644,
+      "latency_ms_mean": 107.6,
+      "latency_ms_median": 80.8,
+      "latency_ms_p95": 110.3,
+      "settings": {
+        "strategy": "dense",
+        "decompose": false,
+        "verify": false,
+        "detect_conflicts": false,
+        "structured": false,
+        "max_rounds": 1
+      }
+    },
+    "ablation_no_decomposition": {
+      "accuracy": 0.467,
+      "n": 75,
+      "abstain_rate": 0.307,
+      "precision_when_answered": 0.635,
+      "by_category": {
+        "bridge": 0.0,
+        "contradiction": 1.0,
+        "exact_numeric": 0.412,
+        "multihop_compare": 0.0,
+        "multihop_growth": 0.0,
+        "relational": 0.667,
+        "robustness_calendar": 0.0,
+        "robustness_paraphrase": 0.667,
+        "robustness_text_only": 0.0,
+        "semantic": 0.5,
+        "temporal": 0.75,
+        "unanswerable": 0.5
+      },
+      "unsupported_claim_rate": 0.111,
+      "citation_precision": 0.616,
+      "latency_ms_mean": 341.3,
+      "latency_ms_median": 236.4,
+      "latency_ms_p95": 1013.3,
+      "settings": {
+        "strategy": "adaptive",
+        "decompose": false,
+        "verify": true,
+        "detect_conflicts": true,
+        "structured": false
+      }
+    },
+    "ablation_no_verification": {
+      "accuracy": 0.973,
+      "n": 75,
+      "abstain_rate": 0.067,
+      "precision_when_answered": 0.986,
+      "by_category": {
+        "bridge": 1.0,
+        "contradiction": 1.0,
+        "exact_numeric": 1.0,
+        "multihop_compare": 1.0,
+        "multihop_growth": 1.0,
+        "relational": 1.0,
+        "robustness_calendar": 1.0,
+        "robustness_paraphrase": 1.0,
+        "robustness_text_only": 0.0,
+        "semantic": 1.0,
+        "temporal": 1.0,
+        "unanswerable": 1.0
+      },
+      "unsupported_claim_rate": 0.0,
+      "citation_precision": 0.723,
+      "latency_ms_mean": 231.4,
+      "latency_ms_median": 138.1,
+      "latency_ms_p95": 795.5,
+      "settings": {
+        "strategy": "adaptive",
+        "decompose": true,
+        "verify": false,
+        "detect_conflicts": true,
+        "structured": true,
+        "max_rounds": 1
+      }
+    },
+    "ablation_fixed_fusion": {
+      "accuracy": 0.84,
+      "n": 75,
+      "abstain_rate": 0.173,
+      "precision_when_answered": 0.952,
+      "by_category": {
+        "bridge": 0.0,
+        "contradiction": 1.0,
+        "exact_numeric": 0.882,
+        "multihop_compare": 1.0,
+        "multihop_growth": 0.833,
+        "relational": 0.667,
+        "robustness_calendar": 1.0,
+        "robustness_paraphrase": 1.0,
+        "robustness_text_only": 0.0,
+        "semantic": 1.0,
+        "temporal": 0.917,
+        "unanswerable": 1.0
+      },
+      "unsupported_claim_rate": 0.122,
+      "citation_precision": 0.766,
+      "latency_ms_mean": 444.5,
+      "latency_ms_median": 263.9,
+      "latency_ms_p95": 1089.6,
+      "settings": {
+        "strategy": "hybrid_rrf",
+        "decompose": true,
+        "verify": true,
+        "detect_conflicts": true,
+        "structured": true
+      }
+    },
+    "ablation_no_structured_lookup": {
+      "accuracy": 0.84,
+      "n": 75,
+      "abstain_rate": 0.173,
+      "precision_when_answered": 0.952,
+      "by_category": {
+        "bridge": 0.0,
+        "contradiction": 1.0,
+        "exact_numeric": 0.882,
+        "multihop_compare": 1.0,
+        "multihop_growth": 0.833,
+        "relational": 0.667,
+        "robustness_calendar": 1.0,
+        "robustness_paraphrase": 1.0,
+        "robustness_text_only": 0.0,
+        "semantic": 1.0,
+        "temporal": 0.917,
+        "unanswerable": 1.0
+      },
+      "unsupported_claim_rate": 0.122,
+      "citation_precision": 0.762,
+      "latency_ms_mean": 500.4,
+      "latency_ms_median": 322.6,
+      "latency_ms_p95": 1198.3,
+      "settings": {
+        "strategy": "adaptive",
+        "decompose": true,
+        "verify": true,
+        "detect_conflicts": true,
+        "structured": false
+      }
+    },
+    "ablation_no_conflict_analysis": {
+      "accuracy": 0.84,
+      "n": 75,
+      "abstain_rate": 0.173,
+      "precision_when_answered": 0.952,
+      "by_category": {
+        "bridge": 0.0,
+        "contradiction": 1.0,
+        "exact_numeric": 0.882,
+        "multihop_compare": 1.0,
+        "multihop_growth": 0.833,
+        "relational": 0.667,
+        "robustness_calendar": 1.0,
+        "robustness_paraphrase": 1.0,
+        "robustness_text_only": 0.0,
+        "semantic": 1.0,
+        "temporal": 0.917,
+        "unanswerable": 1.0
+      },
+      "unsupported_claim_rate": 0.122,
+      "citation_precision": 0.762,
+      "latency_ms_mean": 500.4,
+      "latency_ms_median": 358.7,
+      "latency_ms_p95": 1093.4,
+      "settings": {
+        "strategy": "adaptive",
+        "decompose": true,
+        "verify": true,
+        "detect_conflicts": false,
+        "structured": true
+      }
+    }
+  },
+  "verifier": {
+    "n_cases": 225,
+    "by_type": {
+      "gold": 33,
+      "wrong_value": 33,
+      "wrong_period": 33,
+      "wrong_entity": 33,
+      "irrelevant_evidence": 33,
+      "gold_text": 30,
+      "role_or_direction_swap": 30
+    },
+    "full_verifier": {
+      "accuracy": 0.911,
+      "precision_supported": 1.0,
+      "recall_supported": 0.683,
+      "f1": 0.811,
+      "accuracy_by_case": {
+        "gold": 0.909,
+        "wrong_value": 1.0,
+        "wrong_period": 1.0,
+        "wrong_entity": 1.0,
+        "irrelevant_evidence": 1.0,
+        "gold_text": 0.433,
+        "role_or_direction_swap": 1.0
+      },
+      "ms_per_claim": 143.3
+    },
+    "numeric_rules_only (no NLI)": {
+      "accuracy": 0.867,
+      "precision_supported": 1.0,
+      "recall_supported": 0.524,
+      "f1": 0.688,
+      "accuracy_by_case": {
+        "gold": 1.0,
+        "wrong_value": 1.0,
+        "wrong_period": 1.0,
+        "wrong_entity": 1.0,
+        "irrelevant_evidence": 1.0,
+        "gold_text": 0.0,
+        "role_or_direction_swap": 1.0
+      },
+      "ms_per_claim": 0.2
+    },
+    "nli_only": {
+      "accuracy": 0.8,
+      "precision_supported": 0.636,
+      "recall_supported": 0.667,
+      "f1": 0.651,
+      "accuracy_by_case": {
+        "gold": 0.879,
+        "wrong_value": 1.0,
+        "wrong_period": 0.303,
+        "wrong_entity": 0.97,
+        "irrelevant_evidence": 1.0,
+        "gold_text": 0.433,
+        "role_or_direction_swap": 1.0
+      },
+      "ms_per_claim": 146.0
+    },
+    "lexical_overlap_baseline": {
+      "accuracy": 0.747,
+      "precision_supported": 0.542,
+      "recall_supported": 0.619,
+      "f1": 0.578,
+      "accuracy_by_case": {
+        "gold": 1.0,
+        "wrong_value": 0.576,
+        "wrong_period": 0.576,
+        "wrong_entity": 0.879,
+        "irrelevant_evidence": 1.0,
+        "gold_text": 0.2,
+        "role_or_direction_swap": 0.967
+      },
+      "ms_per_claim": 0.1
+    }
+  },
+  "conflict_classifier": {
+    "n": 360,
+    "accuracy": 1.0,
+    "accuracy_by_type": {
+      "consistent": 1.0,
+      "different_entity": 1.0,
+      "different_period": 1.0,
+      "different_scope": 1.0,
+      "different_terminology": 1.0,
+      "genuine_contradiction": 1.0,
+      "restatement": 1.0,
+      "unclear_reference": 1.0
+    },
+    "confusion": {
+      "consistent": {
+        "consistent": 40
+      },
+      "different_entity": {
+        "different_entity": 40
+      },
+      "different_period": {
+        "different_period": 40
+      },
+      "different_scope": {
+        "different_scope": 80
+      },
+      "different_terminology": {
+        "different_terminology": 40
+      },
+      "genuine_contradiction": {
+        "genuine_contradiction": 40
+      },
+      "restatement": {
+        "restatement": 40
+      },
+      "unclear_reference": {
+        "unclear_reference": 40
+      }
+    },
+    "note": "pairs are constructed by controlled perturbation of real XBRL facts"
+  },
+  "failure_analysis": {
+    "n_failures": 12,
+    "failure_types": {
+      "over-abstention (evidence retrieved but claim rejected/not extracted)": 6,
+      "combination step failed (one sub-answer missing or wrong)": 1,
+      "retrieval miss (no relevant chunk retrieved)": 5
+    },
+    "failures": [
+      {
+        "id": "Q027",
+        "split": "test",
+        "category": "exact_numeric",
+        "query": "What was VMware's total revenue in fiscal 2023?",
+        "gold": "13.35 billion USD",
+        "correct": false,
+        "reason": "abstained",
+        "decision": "abstain",
+        "answer": "I cannot answer this reliably from the indexed documents (insufficient supported evidence).",
+        "uncertainty": "high",
+        "conflicts": "unclear_reference",
+        "n_subqueries": 1,
+        "retrieved_relevant": true,
+        "latency_ms": 710
+      },
+      {
+        "id": "Q028",
+        "split": "test",
+        "category": "exact_numeric",
+        "query": "How much net income did VMware report for fiscal 2023?",
+        "gold": "1.31 billion USD",
+        "correct": false,
+        "reason": "abstained",
+        "decision": "abstain",
+        "answer": "I cannot answer this reliably from the indexed documents (insufficient supported evidence).",
+        "uncertainty": "high",
+        "conflicts": "",
+        "n_subqueries": 1,
+        "retrieved_relevant": true,
+        "latency_ms": 745
+      },
+      {
+        "id": "Q031",
+        "split": "test",
+        "category": "temporal",
+        "query": "What was VMware's revenue in the second quarter of fiscal 2024?",
+        "gold": "3.41 billion USD",
+        "correct": false,
+        "reason": "abstained",
+        "decision": "abstain",
+        "answer": "I cannot answer this reliably from the indexed documents (insufficient supported evidence).",
+        "uncertainty": "high",
+        "conflicts": "different_terminology;unclear_reference",
+        "n_subqueries": 1,
+        "retrieved_relevant": true,
+        "latency_ms": 631
+      },
+      {
+        "id": "Q032",
+        "split": "test",
+        "category": "multihop_growth",
+        "query": "By what percentage did VMware's revenue change from fiscal 2022 to fiscal 2023?",
+        "gold": "+3.9%",
+        "correct": false,
+        "reason": "growth missing/wrong",
+        "decision": "partial",
+        "answer": "Partial answer: VMware, Inc. reported revenue of $12.85 billion for FY2022 (GAAP consolidated).",
+        "uncertainty": "medium",
+        "conflicts": "unclear_reference",
+        "n_subqueries": 2,
+        "retrieved_relevant": true,
+        "latency_ms": 922
+      },
+      {
+        "id": "Q044",
+        "split": "test",
+        "category": "relational",
+        "query": "Who is the chief executive officer of NVIDIA?",
+        "gold": "Jen-Hsun Huang",
+        "correct": false,
+        "reason": "abstained",
+        "decision": "abstain",
+        "answer": "I cannot answer this reliably from the indexed documents (insufficient supported evidence).",
+        "uncertainty": "high",
+        "conflicts": "",
+        "n_subqueries": 1,
+        "retrieved_relevant": true,
+        "latency_ms": 911
+      },
+      {
+        "id": "Q063",
+        "split": "test",
+        "category": "relational",
+        "query": "Which company acquired Activision Blizzard?",
+        "gold": "Microsoft",
+        "correct": false,
+        "reason": "abstained",
+        "decision": "abstain",
+        "answer": "I cannot answer this reliably from the indexed documents (insufficient supported evidence).",
+        "uncertainty": "high",
+        "conflicts": "",
+        "n_subqueries": 1,
+        "retrieved_relevant": true,
+        "latency_ms": 526
+      },
+      {
+        "id": "Q064",
+        "split": "test",
+        "category": "relational",
+        "query": "Which company acquired VMware?",
+        "gold": "Broadcom",
+        "correct": false,
+        "reason": "abstained",
+        "decision": "abstain",
+        "answer": "I cannot answer this reliably from the indexed documents (insufficient supported evidence).",
+        "uncertainty": "high",
+        "conflicts": "",
+        "n_subqueries": 1,
+        "retrieved_relevant": true,
+        "latency_ms": 627
+      },
+      {
+        "id": "Q065",
+        "split": "test",
+        "category": "relational",
+        "query": "Who manufactures NVIDIA's chips?",
+        "gold": "Taiwan Semiconductor",
+        "correct": false,
+        "reason": "entity missing",
+        "decision": "partial",
+        "answer": "Partial answer: Samsung is a supplier/manufacturing partner of NVIDIA Corporation.",
+        "uncertainty": "medium",
+        "conflicts": "",
+        "n_subqueries": 1,
+        "retrieved_relevant": false,
+        "latency_ms": 530
+      },
+      {
+        "id": "Q067",
+        "split": "test",
+        "category": "bridge",
+        "query": "Who is the CEO of the company that acquired VMware?",
+        "gold": "Hock Tan",
+        "correct": false,
+        "reason": "abstained",
+        "decision": "abstain",
+        "answer": "I cannot answer this reliably from the indexed documents (insufficient supported evidence).",
+        "uncertainty": "high",
+        "conflicts": "",
+        "n_subqueries": 2,
+        "retrieved_relevant": false,
+        "latency_ms": 674
+      },
+      {
+        "id": "Q068",
+        "split": "test",
+        "category": "bridge",
+        "query": "Who is the CEO of the company that acquired Activision Blizzard?",
+        "gold": "Satya Nadella",
+        "correct": false,
+        "reason": "abstained",
+        "decision": "abstain",
+        "answer": "I cannot answer this reliably from the indexed documents (insufficient supported evidence).",
+        "uncertainty": "high",
+        "conflicts": "",
+        "n_subqueries": 2,
+        "retrieved_relevant": false,
+        "latency_ms": 525
+      },
+      {
+        "id": "Q084",
+        "split": "test",
+        "category": "robustness_text_only",
+        "query": "What was NVIDIA's Data Center segment revenue in the third quarter of fiscal 2027?",
+        "gold": "107.6 billion USD",
+        "correct": false,
+        "reason": "value missing",
+        "decision": "answer",
+        "answer": "NVIDIA Corporation reported revenue of $115.84 billion for Q3 FY2027 (GAAP consolidated).",
+        "uncertainty": "low",
+        "conflicts": "different_scope;unclear_reference",
+        "n_subqueries": 1,
+        "retrieved_relevant": false,
+        "latency_ms": 463
+      },
+      {
+        "id": "Q085",
+        "split": "test",
+        "category": "robustness_text_only",
+        "query": "How many employees did NVIDIA have at the end of its last fiscal year?",
+        "gold": "approximately 42,000",
+        "correct": false,
+        "reason": "abstained",
+        "decision": "abstain",
+        "answer": "I cannot answer this reliably from the indexed documents (insufficient supported evidence).",
+        "uncertainty": "high",
+        "conflicts": "",
+        "n_subqueries": 1,
+        "retrieved_relevant": false,
+        "latency_ms": 268
+      }
+    ]
+  },
+  "total_seconds": 355.0
+}

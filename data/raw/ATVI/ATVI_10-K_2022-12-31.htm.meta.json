@@ -1,0 +1,13 @@
+{
+  "ticker": "ATVI",
+  "company": "Activision Blizzard, Inc.",
+  "form": "10-K",
+  "filing_date": "2023-02-23",
+  "report_date": "2022-12-31",
+  "accession": "0001628280-23-004842",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/718877/000162828023004842/atvi-20221231.htm",
+  "title": "Activision Blizzard, Inc. 10-K for period ending 2022-12-31",
+  "sha256": "14aa4f3f48de09225618cacf7a90ea516056df9bdf975c3b7e2e6c74de918b9c",
+  "bytes": 4367827,
+  "retrieved_at": "2026-12-14T16:25:23+00:00"
+}

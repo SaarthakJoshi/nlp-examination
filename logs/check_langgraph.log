@@ -1,0 +1,35 @@
+
+Loading weights:   0%|          | 0/73 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 73/73 [00:00<00:00, 1467.83it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Loading weights:   0%|          | 0/106 [00:00<?, ?it/s]
+Loading weights:  23%|██▎       | 24/106 [00:00<00:00, 236.07it/s]
+Loading weights: 100%|██████████| 106/106 [00:00<00:00, 626.50it/s]
+[models] loaded NLI cross-encoder/nli-deberta-v3-small in 2.7s labels=['contradiction', 'entailment', 'neutral']
+
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 103/103 [00:00<00:00, 1714.81it/s]
+[models] loaded embedder sentence-transformers/all-MiniLM-L6-v2 in 2.0s
+{
+  "queries": 90,
+  "identical_answers": 90,
+  "python_ms_per_query": 371.4,
+  "langgraph_ms_per_query": 348.9,
+  "mean_graph_steps": 6.9,
+  "max_graph_steps": 9,
+  "example_trace": [
+    "analyze",
+    "plan(2 sub-questions)",
+    "S1:start",
+    "S1:retrieve(round 1)",
+    "S1:verify(1/1 supported)",
+    "S2:start",
+    "S2:retrieve(round 1)",
+    "S2:verify(1/1 supported)",
+    "finalize"
+  ]
+}
+LANGGRAPH CHECK OK: 90/90 identical
+
+[exit code 0]

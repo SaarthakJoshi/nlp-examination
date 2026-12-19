@@ -1,0 +1,11 @@
+{
+  "ticker": "AAPL",
+  "company": "Apple Inc.",
+  "form": "XBRL-companyfacts",
+  "doc_type": "structured_financial_data",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+  "title": "Apple Inc. XBRL company facts (SEC API)",
+  "sha256": "f085735b4d08fb116ade18d24247ffabe11df8eb52eae6556b165831f15ef1ad",
+  "bytes": 3859564,
+  "retrieved_at": "2026-12-14T16:25:38+00:00"
+}

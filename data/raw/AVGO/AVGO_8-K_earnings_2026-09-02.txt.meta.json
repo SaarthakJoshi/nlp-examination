@@ -1,0 +1,15 @@
+{
+  "ticker": "AVGO",
+  "company": "Broadcom Inc.",
+  "form": "8-K",
+  "doc_type": "earnings_release",
+  "filing_date": "2026-09-02",
+  "report_date": "2026-09-02",
+  "accession": "0001730168-26-000076",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000076/avgo-08022026x8kxex99.htm",
+  "title": "Broadcom Inc. earnings press release (8-K Ex.99.1) filed 2026-09-02",
+  "note": "Exhibit 99.1 HTML converted to plain text at acquisition time (tables kept as pipe-separated rows).",
+  "sha256": "f03264b0ac2ecf2db7f84eac62ffeaf170068b80107951e1312e5715163b08f3",
+  "bytes": 24421,
+  "retrieved_at": "2026-12-14T16:25:29+00:00"
+}

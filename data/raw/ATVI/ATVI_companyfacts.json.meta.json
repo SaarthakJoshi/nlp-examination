@@ -1,0 +1,11 @@
+{
+  "ticker": "ATVI",
+  "company": "Activision Blizzard, Inc.",
+  "form": "XBRL-companyfacts",
+  "doc_type": "structured_financial_data",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000718877.json",
+  "title": "Activision Blizzard, Inc. XBRL company facts (SEC API)",
+  "sha256": "351f5b80a2330a60ec16c6fcca4d6df1e6926dd843918a510dd1fa597644cf0d",
+  "bytes": 2872983,
+  "retrieved_at": "2026-12-14T16:25:27+00:00"
+}

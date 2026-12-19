@@ -1,0 +1,13 @@
+{
+  "ticker": "ATVI",
+  "company": "Activision Blizzard, Inc.",
+  "form": "10-Q",
+  "filing_date": "2023-07-31",
+  "report_date": "2023-06-30",
+  "accession": "0001628280-23-026269",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/718877/000162828023026269/atvi-20230630.htm",
+  "title": "Activision Blizzard, Inc. 10-Q for period ending 2023-06-30",
+  "sha256": "1386dfcfdc2150ad134932063fa33347240879d7d4e14ffcb5b05a50a2a65bc9",
+  "bytes": 2910029,
+  "retrieved_at": "2026-12-14T16:25:24+00:00"
+}

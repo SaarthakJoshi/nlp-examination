@@ -1,0 +1,15 @@
+{
+  "ticker": "VMW",
+  "company": "VMware, Inc.",
+  "form": "8-K",
+  "doc_type": "earnings_release",
+  "filing_date": "2023-08-31",
+  "report_date": "2023-08-31",
+  "accession": "0001124610-23-000059",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/1124610/000112461023000059/pressreleasefinancials_831.htm",
+  "title": "VMware, Inc. earnings press release (8-K Ex.99.1) filed 2023-08-31",
+  "note": "Exhibit 99.1 HTML converted to plain text at acquisition time (tables kept as pipe-separated rows).",
+  "sha256": "eaad8952f86de8e3ed57e25b68b4bc41df20745ebfd4b9244e6ff0a54124587f",
+  "bytes": 47548,
+  "retrieved_at": "2026-12-14T16:25:32+00:00"
+}

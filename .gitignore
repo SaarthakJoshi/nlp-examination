@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# Generated artefacts (re-created by the scripts, see README)
+data/index/
+data/index_exp/
+data/models/
+data/uploads/
+cache/
+results/
+
+# Node / OS / editor
+node_modules/
+.DS_Store
+Thumbs.db

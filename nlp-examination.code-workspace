@@ -1,0 +1,206 @@
+{
+  "folders": [
+    {
+      "path": ".",
+      "name": "nlp-examination"
+    }
+  ],
+  "settings": {
+    "python.defaultInterpreterPath": "${workspaceFolder:nlp-examination}\\.venv\\Scripts\\python.exe",
+    "python.terminal.activateEnvironment": true,
+    "files.exclude": {
+      "**/__pycache__": true
+    },
+    "jupyter.notebookFileRoot": "${workspaceFolder}"
+  },
+  "tasks": {
+    "version": "2.0.0",
+    "options": {
+      "shell": {
+        "executable": "powershell.exe",
+        "args": [
+          "-NoProfile",
+          "-ExecutionPolicy",
+          "Bypass",
+          "-Command"
+        ]
+      },
+      "cwd": "${workspaceFolder:nlp-examination}"
+    },
+    "presentation": {
+      "reveal": "always",
+      "panel": "dedicated",
+      "clear": true
+    },
+    "tasks": [
+      {
+        "label": "1. Setup environment (install dependencies)",
+        "type": "process",
+        "command": "cmd.exe",
+        "args": [
+          "/c",
+          "scripts\\win\\setup.bat > logs\\setup.log 2>&1 & type logs\\setup.log"
+        ],
+        "problemMatcher": [],
+        "options": {
+          "cwd": "${workspaceFolder:nlp-examination}"
+        }
+      },
+      {
+        "label": "2. Download SEC dataset",
+        "type": "process",
+        "command": "${workspaceFolder:nlp-examination}\\.venv\\Scripts\\python.exe",
+        "args": [
+          "scripts/run_task.py",
+          "fetch_data.py"
+        ],
+        "problemMatcher": [],
+        "options": {
+          "cwd": "${workspaceFolder:nlp-examination}"
+        }
+      },
+      {
+        "label": "3. Build index (ingest all documents)",
+        "type": "process",
+        "command": "${workspaceFolder:nlp-examination}\\.venv\\Scripts\\python.exe",
+        "args": [
+          "scripts/run_task.py",
+          "build_index.py"
+        ],
+        "problemMatcher": [],
+        "options": {
+          "cwd": "${workspaceFolder:nlp-examination}"
+        }
+      },
+      {
+        "label": "3b. Create evaluation set (verified ground truth)",
+        "type": "process",
+        "command": "${workspaceFolder:nlp-examination}\\.venv\\Scripts\\python.exe",
+        "args": [
+          "scripts/run_task.py",
+          "make_eval_set.py"
+        ],
+        "problemMatcher": [],
+        "options": {
+          "cwd": "${workspaceFolder:nlp-examination}"
+        }
+      },
+      {
+        "label": "4. Fine-tune transformer query classifier",
+        "type": "process",
+        "command": "${workspaceFolder:nlp-examination}\\.venv\\Scripts\\python.exe",
+        "args": [
+          "scripts/run_task.py",
+          "train_query_classifier.py"
+        ],
+        "problemMatcher": [],
+        "options": {
+          "cwd": "${workspaceFolder:nlp-examination}"
+        }
+      },
+      {
+        "label": "5. Run evaluation (metrics, baselines, ablations)",
+        "type": "process",
+        "command": "${workspaceFolder:nlp-examination}\\.venv\\Scripts\\python.exe",
+        "args": [
+          "scripts/run_task.py",
+          "run_eval.py"
+        ],
+        "problemMatcher": [],
+        "options": {
+          "cwd": "${workspaceFolder:nlp-examination}"
+        }
+      },
+      {
+        "label": "6. Run resource experiments",
+        "type": "process",
+        "command": "${workspaceFolder:nlp-examination}\\.venv\\Scripts\\python.exe",
+        "args": [
+          "scripts/run_task.py",
+          "run_experiments.py"
+        ],
+        "problemMatcher": [],
+        "options": {
+          "cwd": "${workspaceFolder:nlp-examination}"
+        }
+      },
+      {
+        "label": "6b. Build technical report from results",
+        "type": "process",
+        "command": "${workspaceFolder:nlp-examination}\\.venv\\Scripts\\python.exe",
+        "args": [
+          "scripts/run_task.py",
+          "make_report.py"
+        ],
+        "problemMatcher": [],
+        "options": {
+          "cwd": "${workspaceFolder:nlp-examination}"
+        }
+      },
+      {
+        "label": "7. Start web application (http://127.0.0.1:5000)",
+        "type": "process",
+        "command": "${workspaceFolder:nlp-examination}\\.venv\\Scripts\\python.exe",
+        "args": [
+          "scripts/run_task.py",
+          "app.py"
+        ],
+        "problemMatcher": [],
+        "options": {
+          "cwd": "${workspaceFolder:nlp-examination}"
+        },
+        "isBackground": true
+      },
+      {
+        "label": "0. Run full pipeline (tasks 2-6 in order)",
+        "dependsOrder": "sequence",
+        "problemMatcher": [],
+        "dependsOn": [
+          "2. Download SEC dataset",
+          "3. Build index (ingest all documents)",
+          "3b. Create evaluation set (verified ground truth)",
+          "4. Fine-tune transformer query classifier",
+          "5. Run evaluation (metrics, baselines, ablations)",
+          "6. Run resource experiments",
+          "6b. Build technical report from results"
+        ]
+      },
+      {
+        "label": "8. Run unit tests",
+        "type": "process",
+        "command": "${workspaceFolder:nlp-examination}\\.venv\\Scripts\\python.exe",
+        "args": [
+          "tests/test_core.py"
+        ],
+        "problemMatcher": [],
+        "options": {
+          "cwd": "${workspaceFolder:nlp-examination}"
+        }
+      },
+      {
+        "label": "9. Check LangGraph orchestration (equivalence + overhead)",
+        "type": "process",
+        "command": "${workspaceFolder:nlp-examination}\\.venv\\Scripts\\python.exe",
+        "args": [
+          "scripts/run_task.py",
+          "check_langgraph.py"
+        ],
+        "problemMatcher": [],
+        "options": {
+          "cwd": "${workspaceFolder:nlp-examination}"
+        }
+      },
+      {
+        "label": "10. Final re-run: install deps, evaluate, LangGraph check, report",
+        "dependsOrder": "sequence",
+        "problemMatcher": [],
+        "dependsOn": [
+          "1. Setup environment (install dependencies)",
+          "5. Run evaluation (metrics, baselines, ablations)",
+          "9. Check LangGraph orchestration (equivalence + overhead)",
+          "6b. Build technical report from results"
+        ]
+      }
+    ]
+  }
+}

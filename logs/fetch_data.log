@@ -1,0 +1,39 @@
+== MSFT (Microsoft Corporation)
+   exists MSFT_10-K_2026-06-30.htm
+   exists MSFT_10-Q_2026-09-30.htm
+   exists MSFT_8-K_earnings_2026-10-28.txt
+   exists MSFT_8-K_earnings_2026-07-29.txt
+   exists MSFT_companyfacts.json
+== ATVI (Activision Blizzard, Inc.)
+   exists ATVI_10-K_2022-12-31.htm
+   exists ATVI_10-Q_2023-06-30.htm
+   exists ATVI_8-K_earnings_2023-07-19.txt
+   exists ATVI_8-K_earnings_2023-04-26.txt
+   exists ATVI_companyfacts.json
+== AVGO (Broadcom Inc.)
+   exists AVGO_10-K_2025-11-02.htm
+   exists AVGO_10-Q_2026-08-02.htm
+   exists AVGO_8-K_earnings_2026-12-09.txt
+   exists AVGO_8-K_earnings_2026-09-02.txt
+   exists AVGO_companyfacts.json
+== VMW (VMware, Inc.)
+   exists VMW_10-K_2023-02-03.htm
+   exists VMW_10-Q_2023-08-04.htm
+   exists VMW_8-K_earnings_2023-08-31.txt
+   exists VMW_8-K_earnings_2023-06-01.txt
+   exists VMW_companyfacts.json
+== NVDA (NVIDIA Corporation)
+   exists NVDA_10-K_2026-01-25.htm
+   exists NVDA_10-Q_2026-10-25.htm
+   exists NVDA_8-K_earnings_2026-11-17.txt
+   exists NVDA_8-K_earnings_2026-08-26.txt
+   exists NVDA_companyfacts.json
+== AAPL (Apple Inc.)
+   exists AAPL_10-K_2026-09-26.htm
+   exists AAPL_10-Q_2026-06-27.htm
+   exists AAPL_8-K_earnings_2026-11-02.txt
+   exists AAPL_8-K_earnings_2026-07-30.txt
+   exists AAPL_companyfacts.json
+DONE: 30 source files in C:\Users\saart\Documents\nlp examination\data\raw (3s). Manifest: C:\Users\saart\Documents\nlp examination\data\raw\manifest.csv
+
+[exit code 0]

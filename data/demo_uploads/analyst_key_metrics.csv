@@ -1,0 +1,25 @@
+ticker,metric,value,unit,period,fy,fq,source,scope
+AAPL,net_income,141427250000,USD,FY2026,2026,0,"analyst sheet (demo, row 1 altered)",GAAP consolidated
+AAPL,revenue,478834000000,USD,FY2026,2026,0,"analyst sheet (demo, row 1 altered)",GAAP consolidated
+AAPL,net_income,112010000000,USD,FY2025,2025,0,"analyst sheet (demo, row 1 altered)",GAAP consolidated
+AAPL,revenue,416161000000,USD,FY2025,2025,0,"analyst sheet (demo, row 1 altered)",GAAP consolidated
+AAPL,net_income,93736000000,USD,FY2024,2024,0,"analyst sheet (demo, row 1 altered)",GAAP consolidated
+AAPL,revenue,391035000000,USD,FY2024,2024,0,"analyst sheet (demo, row 1 altered)",GAAP consolidated
+AAPL,net_income,96995000000,USD,FY2023,2023,0,"analyst sheet (demo, row 1 altered)",GAAP consolidated
+AAPL,revenue,383285000000,USD,FY2023,2023,0,"analyst sheet (demo, row 1 altered)",GAAP consolidated
+AAPL,net_income,99803000000,USD,FY2022,2022,0,"analyst sheet (demo, row 1 altered)",GAAP consolidated
+AAPL,revenue,394328000000,USD,FY2022,2022,0,"analyst sheet (demo, row 1 altered)",GAAP consolidated
+AAPL,net_income,94680000000,USD,FY2021,2021,0,"analyst sheet (demo, row 1 altered)",GAAP consolidated
+AAPL,revenue,365817000000,USD,FY2021,2021,0,"analyst sheet (demo, row 1 altered)",GAAP consolidated
+AAPL,net_income,57411000000,USD,FY2020,2020,0,"analyst sheet (demo, row 1 altered)",GAAP consolidated
+AAPL,revenue,274515000000,USD,FY2020,2020,0,"analyst sheet (demo, row 1 altered)",GAAP consolidated
+AAPL,net_income,55256000000,USD,FY2019,2019,0,"analyst sheet (demo, row 1 altered)",GAAP consolidated
+AAPL,revenue,260174000000,USD,FY2019,2019,0,"analyst sheet (demo, row 1 altered)",GAAP consolidated
+ATVI,net_income,1513000000,USD,FY2022,2022,0,"analyst sheet (demo, row 1 altered)",GAAP consolidated
+ATVI,revenue,7528000000,USD,FY2022,2022,0,"analyst sheet (demo, row 1 altered)",GAAP consolidated
+ATVI,net_income,2699000000,USD,FY2021,2021,0,"analyst sheet (demo, row 1 altered)",GAAP consolidated
+ATVI,revenue,8803000000,USD,FY2021,2021,0,"analyst sheet (demo, row 1 altered)",GAAP consolidated
+ATVI,net_income,2197000000,USD,FY2020,2020,0,"analyst sheet (demo, row 1 altered)",GAAP consolidated
+ATVI,revenue,8086000000,USD,FY2020,2020,0,"analyst sheet (demo, row 1 altered)",GAAP consolidated
+ATVI,net_income,1503000000,USD,FY2019,2019,0,"analyst sheet (demo, row 1 altered)",GAAP consolidated
+ATVI,revenue,6489000000,USD,FY2019,2019,0,"analyst sheet (demo, row 1 altered)",GAAP consolidated

@@ -1,0 +1,15 @@
+{
+  "ticker": "ATVI",
+  "company": "Activision Blizzard, Inc.",
+  "form": "8-K",
+  "doc_type": "earnings_release",
+  "filing_date": "2023-07-19",
+  "report_date": "2023-07-19",
+  "accession": "0001628280-23-025102",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/718877/000162828023025102/atvi63023ex991prtables.htm",
+  "title": "Activision Blizzard, Inc. earnings press release (8-K Ex.99.1) filed 2023-07-19",
+  "note": "Exhibit 99.1 HTML converted to plain text at acquisition time (tables kept as pipe-separated rows).",
+  "sha256": "6b2db42b1effdbf00015c58c802c2406fd3b44514eba0ea64c5b68bb935529f1",
+  "bytes": 66273,
+  "retrieved_at": "2026-12-14T16:25:25+00:00"
+}

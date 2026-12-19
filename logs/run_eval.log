@@ -1,0 +1,43 @@
+
+Loading weights:   0%|          | 0/73 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 73/73 [00:00<00:00, 994.48it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Loading weights:   0%|          | 0/106 [00:00<?, ?it/s]
+Loading weights:  18%|█▊        | 19/106 [00:00<00:00, 168.27it/s]
+Loading weights:  34%|███▍      | 36/106 [00:00<00:00, 167.91it/s]
+Loading weights: 100%|██████████| 106/106 [00:00<00:00, 476.65it/s]
+[models] loaded NLI cross-encoder/nli-deberta-v3-small in 3.3s labels=['contradiction', 'entailment', 'neutral']
+evaluating 75 test queries; classifier=fine-tuned-transformer; NLI=on
+[1/5] retrieval
+  retrieval bm25        R@5=0.269 MRR=0.428 nDCG=0.27 lat=28.1ms
+  retrieval tfidf       R@5=0.256 MRR=0.434 nDCG=0.271 lat=29.6ms
+  retrieval lsa         R@5=0.256 MRR=0.472 nDCG=0.289 lat=42.8ms
+
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 103/103 [00:00<00:00, 1605.79it/s]
+[models] loaded embedder sentence-transformers/all-MiniLM-L6-v2 in 1.0s
+  retrieval dense       R@5=0.319 MRR=0.42 nDCG=0.28 lat=54.3ms
+  retrieval dense_ivf   R@5=0.325 MRR=0.425 nDCG=0.279 lat=43.0ms
+  retrieval graph       R@5=0.062 MRR=0.094 nDCG=0.054 lat=18.8ms
+  retrieval hybrid_rrf  R@5=0.317 MRR=0.518 nDCG=0.319 lat=43.1ms
+  retrieval adaptive    R@5=0.324 MRR=0.502 nDCG=0.298 lat=60.4ms
+[2/5] answers, baselines, ablations
+  answers full_system                    acc=0.973 unsup=0.004 cite_prec=0.723 lat=344.6ms
+  answers baseline_bm25_single_pass      acc=0.52 unsup=0.0 cite_prec=0.558 lat=64.5ms
+  answers baseline_dense_single_pass     acc=0.707 unsup=0.0 cite_prec=0.644 lat=77.5ms
+  answers ablation_no_decomposition      acc=0.547 unsup=0.009 cite_prec=0.543 lat=232.9ms
+  answers ablation_no_verification       acc=0.973 unsup=0.0 cite_prec=0.723 lat=154.5ms
+  answers ablation_fixed_fusion          acc=0.973 unsup=0.004 cite_prec=0.727 lat=323.8ms
+  answers ablation_no_structured_lookup  acc=0.973 unsup=0.004 cite_prec=0.723 lat=344.4ms
+  answers ablation_no_conflict_analysis  acc=0.973 unsup=0.004 cite_prec=0.723 lat=342.1ms
+[3/5] verifier
+  verifier full_verifier                acc=0.924 P=1.0 R=0.73
+  verifier numeric_rules_only (no NLI)  acc=0.867 P=1.0 R=0.524
+  verifier nli_only                     acc=0.827 P=0.676 R=0.73
+  verifier lexical_overlap_baseline     acc=0.747 P=0.542 R=0.619
+[4/5] conflict classifier
+[5/5] failure analysis
+EVAL OK (248.2s) -> C:\Users\saart\Documents\nlp examination\reports\results\eval_results.json
+
+[exit code 0]

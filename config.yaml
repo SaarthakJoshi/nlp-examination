@@ -1,0 +1,49 @@
+# FinInvestigator configuration (final configuration chosen from experiments in reports/)
+orchestration: langgraph   # langgraph (StateGraph + LangChain retrievers) | python (same logic, plain loop)
+
+paths:
+  raw_dir: data/raw
+  upload_dir: data/uploads
+  index_dir: data/index
+  model_dir: data/models
+  eval_dir: eval
+  results_dir: reports/results
+
+sec:
+  # SEC EDGAR fair-access policy requires a descriptive User-Agent with contact info.
+  user_agent: "FinInvestigator SRH-University-NLP-exam contact@example.org"
+  companies: [MSFT, ATVI, AVGO, VMW, NVDA, AAPL]
+
+chunking:
+  chunk_words: 180        # chosen from chunk-size experiment
+  overlap_words: 30
+
+dedup:
+  shingle_size: 5
+  num_perm: 128
+  bands: 32               # 32 bands x 4 rows -> threshold ~ (1/32)^(1/4) = 0.42 candidate, verified at jaccard >= 0.8
+  near_dup_threshold: 0.8
+
+retrieval:
+  default_k: 8
+  candidate_k: 50
+  rrf_k: 60
+  bm25_k1: 1.5
+  bm25_b: 0.75
+  lsa_dims: 200
+  ivf_nlist: 32
+  ivf_nprobe: 6
+  use_ann: false          # exact search is fast enough at this corpus size (see experiments)
+
+models:
+  embedding: sentence-transformers/all-MiniLM-L6-v2
+  nli: cross-encoder/nli-deberta-v3-small   # chosen in E7 (gold acceptance 1.0 vs 0.909, +16 ms/claim)
+  query_classifier_base: google/bert_uncased_L-4_H-256_A-4
+  query_classifier_dir: data/models/query_classifier
+  llm: ""                 # optional local LLM (e.g. Qwen/Qwen2.5-0.5B-Instruct); empty = template generation
+
+verification:
+  nli_entail_threshold: 0.5
+  min_relevance: 0.25
+  max_retrieval_rounds: 2
+  numeric_tolerance: 0.005

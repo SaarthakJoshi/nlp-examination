@@ -1,0 +1,13 @@
+{
+  "ticker": "MSFT",
+  "company": "Microsoft Corporation",
+  "form": "10-Q",
+  "filing_date": "2026-10-28",
+  "report_date": "2026-09-30",
+  "accession": "0001193125-26-436133",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
+  "title": "Microsoft Corporation 10-Q for period ending 2026-09-30",
+  "sha256": "39506c02ac59a302bc93bc018b35fc222ac9b078b2fe92e3201c78f700023179",
+  "bytes": 5482981,
+  "retrieved_at": "2026-12-14T16:25:20+00:00"
+}

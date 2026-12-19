@@ -1,0 +1,13 @@
+{
+  "ticker": "AAPL",
+  "company": "Apple Inc.",
+  "form": "10-K",
+  "filing_date": "2026-11-03",
+  "report_date": "2026-09-26",
+  "accession": "0000320193-26-000026",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm",
+  "title": "Apple Inc. 10-K for period ending 2026-09-26",
+  "sha256": "906983fb766e7f57cb26e665cd18f2476a5228dd1ec64890b9397bd91c6f8bf3",
+  "bytes": 1650124,
+  "retrieved_at": "2026-12-14T16:25:36+00:00"
+}

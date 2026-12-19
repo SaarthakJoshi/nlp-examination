@@ -1,0 +1,13 @@
+{
+  "ticker": "AVGO",
+  "company": "Broadcom Inc.",
+  "form": "10-Q",
+  "filing_date": "2026-09-10",
+  "report_date": "2026-08-02",
+  "accession": "0001730168-26-000080",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000080/avgo-20260802.htm",
+  "title": "Broadcom Inc. 10-Q for period ending 2026-08-02",
+  "sha256": "7c365eb3c46d24cb661fa459aad4e5e494b5d5af9c4630ca67e2a9fd95a6601b",
+  "bytes": 1729931,
+  "retrieved_at": "2026-12-14T16:25:28+00:00"
+}

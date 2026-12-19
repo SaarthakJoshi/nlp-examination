@@ -1,0 +1,13 @@
+{
+  "ticker": "NVDA",
+  "company": "NVIDIA Corporation",
+  "form": "10-K",
+  "filing_date": "2026-02-25",
+  "report_date": "2026-01-25",
+  "accession": "0001045810-26-000021",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+  "title": "NVIDIA Corporation 10-K for period ending 2026-01-25",
+  "sha256": "d18e9ec5a7caff41b272de4b27b3882e65774bc0b16d21ccee54d39ad8397eff",
+  "bytes": 1967937,
+  "retrieved_at": "2026-12-14T16:25:34+00:00"
+}

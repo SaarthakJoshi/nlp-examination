@@ -1,0 +1,15 @@
+{
+  "ticker": "AAPL",
+  "company": "Apple Inc.",
+  "form": "8-K",
+  "doc_type": "earnings_release",
+  "filing_date": "2026-11-02",
+  "report_date": "2026-11-02",
+  "accession": "0000320193-26-000024",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000024/a8-kex991q4202609262026.htm",
+  "title": "Apple Inc. earnings press release (8-K Ex.99.1) filed 2026-11-02",
+  "note": "Exhibit 99.1 HTML converted to plain text at acquisition time (tables kept as pipe-separated rows).",
+  "sha256": "4e53ea0904b71434f87efc966496f4fc6f40c6e139497e728186d790101e71b6",
+  "bytes": 11550,
+  "retrieved_at": "2026-12-14T16:25:37+00:00"
+}

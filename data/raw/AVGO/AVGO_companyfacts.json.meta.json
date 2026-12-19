@@ -1,0 +1,11 @@
+{
+  "ticker": "AVGO",
+  "company": "Broadcom Inc.",
+  "form": "XBRL-companyfacts",
+  "doc_type": "structured_financial_data",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001730168.json",
+  "title": "Broadcom Inc. XBRL company facts (SEC API)",
+  "sha256": "3bdb6644c12addf1e63c4dc861008d7804fbf3d3f5aa6eb9b97f72c0e89a7adf",
+  "bytes": 2351559,
+  "retrieved_at": "2026-12-14T16:25:30+00:00"
+}

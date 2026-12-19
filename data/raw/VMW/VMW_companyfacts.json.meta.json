@@ -1,0 +1,11 @@
+{
+  "ticker": "VMW",
+  "company": "VMware, Inc.",
+  "form": "XBRL-companyfacts",
+  "doc_type": "structured_financial_data",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001124610.json",
+  "title": "VMware, Inc. XBRL company facts (SEC API)",
+  "sha256": "c6dc000d7b8984a93818b82a2e9cc9011901cad9aa10c5f881b6c430f65f0a6c",
+  "bytes": 3048527,
+  "retrieved_at": "2026-12-14T16:25:34+00:00"
+}

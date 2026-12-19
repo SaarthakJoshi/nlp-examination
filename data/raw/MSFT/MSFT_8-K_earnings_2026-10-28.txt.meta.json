@@ -1,0 +1,15 @@
+{
+  "ticker": "MSFT",
+  "company": "Microsoft Corporation",
+  "form": "8-K",
+  "doc_type": "earnings_release",
+  "filing_date": "2026-10-28",
+  "report_date": "2026-10-28",
+  "accession": "0001193125-26-436122",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436122/msft-ex99_1.htm",
+  "title": "Microsoft Corporation earnings press release (8-K Ex.99.1) filed 2026-10-28",
+  "note": "Exhibit 99.1 HTML converted to plain text at acquisition time (tables kept as pipe-separated rows).",
+  "sha256": "6a0de809873a707f3642a56af37fe1c6de82460fe1fb9cfef27eddf909928507",
+  "bytes": 20583,
+  "retrieved_at": "2026-12-14T16:25:21+00:00"
+}

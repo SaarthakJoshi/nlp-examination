@@ -1,0 +1,13 @@
+{
+  "ticker": "VMW",
+  "company": "VMware, Inc.",
+  "form": "10-K",
+  "filing_date": "2023-03-28",
+  "report_date": "2023-02-03",
+  "accession": "0001124610-23-000015",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/1124610/000112461023000015/vmw-20230203.htm",
+  "title": "VMware, Inc. 10-K for period ending 2023-02-03",
+  "sha256": "49f520b21ecc1d9f64ed31dac07ee5870d30598893db7668b6366f64eeeb78bd",
+  "bytes": 2879308,
+  "retrieved_at": "2026-12-14T16:25:31+00:00"
+}

@@ -1,0 +1,11 @@
+{
+  "ticker": "NVDA",
+  "company": "NVIDIA Corporation",
+  "form": "XBRL-companyfacts",
+  "doc_type": "structured_financial_data",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json",
+  "title": "NVIDIA Corporation XBRL company facts (SEC API)",
+  "sha256": "7988499a02062e73c52c5e49154dcd9c69f82a1d0809af3b5432f087e701de66",
+  "bytes": 4146627,
+  "retrieved_at": "2026-12-14T16:25:36+00:00"
+}
